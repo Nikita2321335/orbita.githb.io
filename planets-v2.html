@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космос — Планеты</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0b0d17;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        header {
+            background: rgba(11, 13, 23, 0.9);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1f243a;
+            position: sticky;
+            top: 0;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #38bdf8;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        nav a:hover, nav a.active {
+            color: #38bdf8;
+        }
+        .container {
+            padding: 50px 10%;
+        }
+        h1 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: #38bdf8;
+        }
+        .planet-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .planet-card {
+            background: #131726;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #1f243a;
+            transition: transform 0.3s;
+        }
+        .planet-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+        .planet-card h2 {
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+        .planet-card span {
+            display: inline-block;
+            font-size: 13px;
+            color: #38bdf8;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+        .planet-card p {
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #070910;
+            color: #64748b;
+            margin-top: 40px;
+        }
+        .author {
+            color: #94a3b8;
+            margin-top: 5px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">COSMOS</div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="planets.html" class="active">Планеты</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Планеты Солнечной системы</h1>
+        <div class="planet-list">
+            <div class="planet-card">
+                <h2>Меркурий</h2>
+                <span>Земная группа</span>
+                <p>Самая маленькая и ближайшая к Солнцу планета. Температура на поверхности колеблется от -180 °C до +430 °C.</p>
+            </div>
+            <div class="planet-card">
+                <h2>Венера</h2>
+                <span>Земная группа</span>
+                <p>Вторая планета от Солнца. Из-за плотной атмосферы из углекислого газа является самой горячей планетой системы.</p>
+            </div>
+            <div class="planet-card">
+                <h2>Земля</h2>
+                <span>Земная группа</span>
+                <p>Третья планета от Солнца и единственное известное во Вселенной место, где существует жизнь.</p>
+            </div>
+            <div class="planet-card">
+                <h2>Марс</h2>
+                <span>Земная группа</span>
+                <p>«Красная планета» с разреженной атмосферой. Здесь находится самая высокая гора в Солнечной системе — вулкан Олимп.</p>
+            </div>
+            <div class="planet-card">
+                <h2>Юпитер</h2>
+                <span>Газовый гигант</span>
+                <p>Крупнейшая планета Солнечной системы. Знаменита своим Большим красным пятном — гигантским штормом.</p>
+            </div>
+            <div class="planet-card">
+                <h2>Сатурн</h2>
+                <span>Газовый гигант</span>
+                <p>Вторая по величине планета, известная своей яркой и сложной системой колец, состоящих изо льда и пыли.</p>
+            </div>
+            <div class="planet-card">
+                <h2>Уран</h2>
+                <span>Ледяной гигант</span>
+                <p>Седьмая планета от Солнца. Уникальна тем, что вращается вокруг Солнца практически «лёжа на боку».</p>
+            </div>
+            <div class="planet-card">
+                <h2>Нептун</h2>
+                <span>Ледяной гигант</span>
+                <p>Самая дальняя планета от Солнца. Здесь дуют самые сильные ветры в Солнечной системе, достигающие 2100 км/ч.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Космический портал. Все права защищены.</p>
+        <p class="author">Сделал ученик 9 класса Тазантиов Никита</p>
+    </footer>
+
+</body>
+</html>

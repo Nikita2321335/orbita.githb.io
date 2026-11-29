@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космос — Главная</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0b0d17;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        header {
+            background: rgba(11, 13, 23, 0.9);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1f243a;
+            position: sticky;
+            top: 0;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #38bdf8;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        nav a:hover, nav a.active {
+            color: #38bdf8;
+        }
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: radial-gradient(circle at center, #1e293b 0%, #0b0d17 100%);
+        }
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            color: #94a3b8;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #38bdf8;
+            color: #0b0d17;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #0284c7;
+            color: #ffffff;
+        }
+        .features {
+            padding: 60px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: #131726;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #1f243a;
+        }
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+        .card p {
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #070910;
+            color: #64748b;
+            margin-top: 40px;
+        }
+        .author {
+            color: #94a3b8;
+            margin-top: 5px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">COSMOS</div>
+        <nav>
+            <a href="index.html" class="active">Главная</a>
+            <a href="planets.html">Планеты</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Бесконечная Вселенная</h1>
+        <p>Откройте для себя тайны далёких галактик, чёрных дыр и планет нашей Солнечной системы.</p>
+        <a href="planets.html" class="btn">Изучить планеты</a>
+    </section>
+
+    <section class="features">
+        <div class="card">
+            <h3>Галактики</h3>
+            <p>Во Вселенной существуют миллиарды галактик. Наш дом — спиральная галактика Млечный Путь.</p>
+        </div>
+        <div class="card">
+            <h3>Чёрные дыры</h3>
+            <p>Области пространства-времени с настолько сильной гравитацией, что её не может покинуть даже свет.</p>
+        </div>
+        <div class="card">
+            <h3>Звёзды</h3>
+            <p>Огромные раскалённые газовые шары, излучающие свет и тепло благодаря термоядерным реакциям.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Космический портал. Все права защищены.</p>
+        <p class="author">Сделал ученик 9 класса Тазантиов Никита</p>
+    </footer>
+
+</body>
+</html>
